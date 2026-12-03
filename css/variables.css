@@ -1,0 +1,9 @@
+/* Paleta da Dra. Renata: azul-petróleo e verde-acinzentado das artes */
+:root {
+  --brand: #1f5a63; --brand-strong: #17474f; --brand-deep: #10353b; --gold: #d7e8e6; --accent: #7fb3ad; --wine: #0a2327; --wine-deep: #06181b;
+  --bg-1: #f8fbfb; --bg-2: #eef4f4; --bg-3: #dde9e8; --bg-4: #17474f; --bg-5: #133e45; --bg-6: #10353b; --bg-7: #0b282c;
+  --text: #17272a; --text-muted: #475a5d; --text-on-dark: #fbf8f6; --text-on-dark-muted: #d3e5e3; --line: #dfeaea;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
